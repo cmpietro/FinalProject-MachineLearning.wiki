@@ -1,1 +1,3 @@
-DRAFT
+Not underestimating the power of the force .... we created tasks and timelines to be our allies....
+
+Tasks were grouped into large sections and each team member volunteered based on their skills and availability.  These tasks were then broken down into smaller and smaller units so that each task could be completed in about an hours time.  
