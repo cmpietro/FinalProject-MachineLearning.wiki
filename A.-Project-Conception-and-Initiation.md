@@ -1,4 +1,4 @@
-Welcome to the FinalProject-MachineLearning wiki!
+It all begins long ago and in a far-away-land...
 
 We initially met and discussed completing any healthcare topic that helped improve infant mortality or increased learning in one area that impacts infant mortality, such as breastfeeding.  
 
