@@ -1,1 +1,3 @@
-DRAFT
+QUOTE ...
+
+Our key performance indicators for this project are really based on instructor and other(s) feedback into our work.  
