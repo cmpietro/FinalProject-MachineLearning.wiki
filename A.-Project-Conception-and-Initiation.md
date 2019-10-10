@@ -14,8 +14,8 @@ Each participant will slack out information found and place any data on GIT in t
 
 Discuss quality, quantity and availability of data found so far, for study. 
 
-We still have the infant mortality data for possible visualizations and for background information. 
-Infant mortality data through 2017.  file:///C:/Users/carol/Downloads/LinkPE17Guide.pdf
+We still have the infant mortality and natality data for possible visualizations and for background information. 
+[CDC 2017 Linked Infant Mortality / Birth Data](https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3A772d3cd9-4864-4580-9316-e884d2ae4a2f)  [CDC Guide for 2018 Natality Data](https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3A72fb9eff-4ef6-4981-91da-bedeff9cfb63)
 
 We decided that for now, daily meetings are not required.  we will continue to share on slack and git all information.  Once we have more data in front of us, we can start to decide the best way to develop the project.  
 
