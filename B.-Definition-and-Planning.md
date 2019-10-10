@@ -1,3 +1,5 @@
+And in that far-away land, the dark side of the force, obscured from view the data we desired...
+
 Initial project topic shifted again as we found little usable data for evaluating the microbiome.   We didn't let this bring us down but re-energized our thoughts towards telling a story about the intersection of Mom/Infant healthcare / infant mortality.  We created some beginning documents to how we would accomplish our goals. 
 Here is a one page graphic representation of a high-level reflection of the project. [Link to High level graphic](https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3Ac901ecef-f750-4ae4-8ba7-7f3c247b941d)
 
