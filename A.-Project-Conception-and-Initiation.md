@@ -1,6 +1,8 @@
 Welcome to the FinalProject-MachineLearning wiki!
 
-MEETING 10 - 3- 19: Meeting resulted in a shift in topic. Outline of shift. 
+We initially met and discussed completing any healthcare topic that helped improve infant mortality or increased learning in one area that impacts infant mortality, such as breastfeeding.  
+
+MEETING 10 - 3- 19: Meeting resulted in a shift in topic. We want to add a newer component into our learning, the microbiome.   
 Next meeting / Saturday...Discuss topic and narrow focus. 
 Broad topic: Healthcare outcomes for Infants and Mothers and the Microbiome!  
 Potential questions for our project: 
