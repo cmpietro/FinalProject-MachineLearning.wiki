@@ -1,4 +1,5 @@
-It all begins long ago and in a far-away-land...
+### It all begins long ago and in a far-away-land...
+> "Truly wonderful the mind of a child is..." - Yoda
 
 We initially met and discussed completing any healthcare topic that helped improve infant mortality or increased learning in one area that impacts infant mortality, such as breastfeeding.  
 
@@ -13,7 +14,8 @@ Each participant will slack out information found and place any data on GIT in t
 
 On our next meeting we discuss quality, quantity and availability of data found so far, for study.  The data seems promising but we seem to all have difficulty finding the granularity of data we need to perform any machine learning project.  We agree to broaden our research and focus to resolve our issues.  
 
-We also, agree we still have the infant mortality and natality data for possible visualizations and for background information.  To view some of our earliest data resources, click the link and use the "back arrow" within your browser to return. 
+We also, agree we still have the infant mortality and natality data for possible visualizations and for background information. 
+ ## To view some of our earliest data resources, click the link and use the "back arrow" within your browser to return. 
 [CDC 2017 Linked Infant Mortality / Birth Data](https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3A772d3cd9-4864-4580-9316-e884d2ae4a2f)  
 [CDC Guide for 2018 Natality Data](https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3A72fb9eff-4ef6-4981-91da-bedeff9cfb63)
 
