@@ -24,7 +24,8 @@ We also, agree we still have the infant mortality and natality data for possible
 
 We decided that for now, daily meetings are not required.  we will continue to share on slack and the git repository all information.  Once we have more data in front of us, we can start to decide the best way to further develop the project.  
 
-Our next meeting we agree to break down of the larger pieces of the project into smaller tasks and how to break these smaller tasks into doable pieces for each of us. We each continue to gathering and documenting all the data.  
+Our next meeting we agree we cannot find enough usage microbiome data.  We agree to break down of the larger pieces of the project into smaller tasks and how to break these smaller tasks into doable pieces for each of us. We each continue to gathering and documenting data, but now the focus is back on the strictly the Mom/infant data.  
 
 An outline of the web page / project is developed. [Outline of our story. ](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/PROJECT%20DOCUMENTATION/OUTLINE%20OF%20THE%20STORY%20for%20FINAL%20PROJECT.txt)
 
+We begin ETL with the creation of several pandas notebooks to clean and examine data.  
