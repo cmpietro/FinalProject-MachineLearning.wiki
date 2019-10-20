@@ -11,7 +11,7 @@ How does the microbiome effect maternal host reponse?
 How do the maternal microbiome influence risks of preterm birth.   
 
 ## To view our initial project documents, click the link and use the "back arrow" within your browser to return. 
-[Final Project Guide excel sheet contains the initial outline of the project](https://github.com/cmpietro/FinalProject-MachineLearning/tree/master/PROJECT%20DOCUMENTATION)
+[Final Project Guide excel sheet contains the initial outline of the project](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/PROJECT%20DOCUMENTATION/FinalProjectGuide.xlsx)
 
  ## To view some of our earliest data resources, click the link.
 [CDC 2017 Linked Infant Mortality / Birth Data](https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3A772d3cd9-4864-4580-9316-e884d2ae4a2f)  
