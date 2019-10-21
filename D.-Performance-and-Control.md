@@ -5,7 +5,7 @@ Our key performance indicators for this project are really based on instructor a
 We finally made it!  Our web site is up and running, the Machine Learning is completed. We completed the requirements and turned our project into reality. 
 
 [Screen shot of Page 1 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP1Home.PNG)<br>
-[Screen shot of Page 2 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP1Team.PNG)<br>
+[Screen shot of Page 2 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP2Team.PNG)<br>
 [Screen shot of Page 3 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP3Topic.PNG)<br>
 [Screen shot of Page 4 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP4History.PNG)<br>
 [Screen shot of Page 5 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP5MBGraphs.PNG)<br>
