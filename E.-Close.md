@@ -4,7 +4,7 @@ And with that, we bring our work to an end.
 
 On 10/21/19 we successfully launched our site using Heroku.  
 
-[The product of our project.  ](https://mother-infant-healthcare.herokuapp.com)<br>
+[The product of our project. Click here to visit the website.  ](https://mother-infant-healthcare.herokuapp.com)<br>
 
 Please enjoy reviewing our website and reach out if you have questions.  
 
