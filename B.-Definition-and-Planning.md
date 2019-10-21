@@ -9,6 +9,14 @@ Initial project topic shifted again as we found little usable data for evaluatin
 
 *  In addition to draft planning documents, we created a one page summary of our project and our goals. [ A link to that document is here. ](https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3Aa2517167-0dab-4f89-9604-589d2e976f0a)  We also have an overall project planning / control document for shared use by the team.
 
+We continued planning, drafting up new visuals and updating the web site for the next week.  
+
+Some of our visuals started taking shape!
+
+[Example of a line graph showing changes in IMR over time. ](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/US_IM_RateByRaceOverYears.png)<br>
+
+
+ 
 
 
   
