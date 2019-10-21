@@ -1,4 +1,5 @@
-Links for the Instructor and TA's:
+General Links for the Instructor and TA's:
+(specific requirement links on page 7)
 
 [Project documentation](https://github.com/cmpietro/FinalProject-MachineLearning/tree/master/PROJECT%20DOCUMENTATION)<br>
 [DRAFT DATA and Cleaning Notebooks](https://github.com/cmpietro/FinalProject-MachineLearning/tree/master/data/DRAFT)<br>
