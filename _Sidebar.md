@@ -10,7 +10,4 @@ Links for the Instructor and TA's:
 [DRAFT ML models](https://github.com/cmpietro/FinalProject-MachineLearning/tree/master/model)<br>
 [Feature importance and Mom/baby ML model](https://github.com/cmpietro/FinalProject-MachineLearning/tree/master/model/ML_models_rm)<br>
 [HTML and Images](https://github.com/cmpietro/FinalProject-MachineLearning/tree/master/templates)<br>
-[Screen shot 1 of Labor Char Machine Learning](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/laborNB1.png)<br>
-[Screen shot 2 of Labor Char Machine Learning](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/laborNB2.png)<br>
-[Screen shot 3 of Labor Char Machine Learning](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/laborNB3.png)<br>
 
