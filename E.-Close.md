@@ -10,3 +10,7 @@ Please enjoy reviewing our website and reach out if you have questions.
 
 [A flyer for our final demo day](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/PROJECT%20DOCUMENTATION/DEMO%20day%20FLYER%20(1).pdf)<br>
 
+[Link to our final demo day poster.](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/PROJECT%20DOCUMENTATION/DEMO%20DAY%20POSTER%20(1).pdf)<br>
+
+
+
