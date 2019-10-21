@@ -6,3 +6,9 @@ Tasks were grouped into large sections and each team member volunteered based on
 
 We worked and worked breaking ground with learning how to create visualizations needed, web pages that worked and machine learning that had some accuracy, all the while, meeting and documenting. 
 
+Additionally, diligence paid off, Microbiome data was found!  Machine learning went into overdrive.  
+[Link to the Microbiome journal article](https://www.ncbi.nlm.nih.gov/pubmed/25974306)<br>
+
+
+
+
