@@ -22,10 +22,13 @@ On our next meeting we discuss quality, quantity and availability of data found 
 
 We also, agree we still have the infant mortality and natality data for possible visualizations and for background information. 
 
-We decided that for now, daily meetings are not required.  we will continue to share on slack and the git repository all information.  Once we have more data in front of us, we can start to decide the best way to further develop the project.  
-
-Our next meeting we agree we cannot find enough usage microbiome data.  We agree to break down of the larger pieces of the project into smaller tasks and how to break these smaller tasks into doable pieces for each of us. We each continue to gathering and documenting data, but now the focus is back on the strictly the Mom/infant data.  
+On our next meeting we agree we cannot find enough usage microbiome data.  We agree to break down of the larger pieces of the project into smaller tasks and how to break these smaller tasks into doable pieces for each of us. We each continue to gathering and documenting data, but now the focus is back on the strictly the Mom/infant data.  
 
 An outline of the web page / project is developed. [Outline of our story. ](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/PROJECT%20DOCUMENTATION/OUTLINE%20OF%20THE%20STORY%20for%20FINAL%20PROJECT.txt)
 
 We begin ETL with the creation of several pandas notebooks to clean and examine data.  
+[Link to the SQL code for our visualizations](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/data/CLEAN%20AND%20FINAL/VISUALIZATION%20DATA/SQL_Visualization.sql)<br>
+[ERD based on our data for Mom/Baby](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/data/MACHINE_LEARNING/ML_SQL_ERD_database/ERD_ML_data.pdf)<br>
+[SQL code for our Machine Learning Data](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/data/MACHINE_LEARNING/ML_SQL_ERD_database/SQL_db_ML_data.sql)
+
+We continued our child like curiosity to explore what is possible with the data that we have.  We created draft Python Pandas notebooks with attempts at various models with our data to see what worked. 
