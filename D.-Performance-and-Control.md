@@ -4,6 +4,15 @@ Our key performance indicators for this project are really based on instructor a
 
 We finally made it!  Our web site is up and running, the Machine Learning is completed. We completed the requirements and turned our project into reality. 
 
+[Link to the Accuracy score of our Delivery category](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/deliveryNB2.png)<br>
+
+[Link to the Accuracy score of our Labor category](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/laborNB3.png)<br>
+
+[Link to the Accuracy score of our Maternal category](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/maternalNB3.png)
+
+[Link to the Accuracy score of our Microbiome category](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/microbiomeNB3.png)
+
+
 [Screen shot of Page 1 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP1Home.PNG)<br>
 [Screen shot of Page 2 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP2Team.PNG)<br>
 [Screen shot of Page 3 of our web site](https://github.com/cmpietro/FinalProject-MachineLearning/blob/master/templates/images/WP3Topic.PNG)<br>
